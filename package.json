@@ -1,0 +1,36 @@
+{
+  "name": "yewlycat",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "YouTube 增强层扩展：播放器 / 推荐流 / 评论 / 界面增强",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "zip": "wxt zip",
+    "compile": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "postinstall": "wxt prepare",
+    "check": "pnpm compile && pnpm test && pnpm build"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "@wxt-dev/module-vue": "^1.0.3",
+    "happy-dom": "^21.0.4",
+    "playwright": "^1.66.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.2.5",
+    "wxt": "^0.21.5"
+  }
+}

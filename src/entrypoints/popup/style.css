@@ -1,0 +1,37 @@
+:root {
+  --yc-bg: #0f1115;
+  --yc-surface: #171a21;
+  --yc-surface-2: #1d2129;
+  --yc-border: rgba(255, 255, 255, 0.09);
+  --yc-text: #e9ecf0;
+  --yc-muted: #9aa3ad;
+  --yc-accent: #ff7a45;
+  --yc-accent-soft: rgba(255, 122, 69, 0.16);
+  --yc-danger: #ff6b6b;
+  --yc-radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--yc-bg);
+  color: var(--yc-text);
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', sans-serif;
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+#app {
+  width: 312px;
+}
